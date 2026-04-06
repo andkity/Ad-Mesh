@@ -1,17 +1,17 @@
 # Architecture Overview
 
-> This document describes the high-level system architecture of ADMesh.  
+> This document describes the high-level system architecture of Ad-Mesh.  
 > Implementation details of proprietary systems are intentionally omitted.
 
 ---
 
 ## System Overview
 
-ADMesh is a two-sided marketplace connecting screen owners with advertisers. The system handles the full lifecycle: onboarding screens, matching them with relevant advertisers, executing ad delivery, and verifying proof-of-play.
+Ad-Mesh is a two-sided marketplace connecting screen owners with advertisers. The system handles the full lifecycle: onboarding screens, matching them with relevant advertisers, executing ad delivery, and verifying proof-of-play.
 
 ```
                            ┌──────────────────────────────────┐
-                           │         ADMesh Cloud        │
+                           │         Ad-Mesh Cloud        │
                            │                                  │
 ┌──────────┐    HTTPS      │  ┌───────────┐  ┌────────────┐  │     ┌──────────────┐
 │  Owner   │──────────────▶│  │  Web App   │  │  REST API  │  │◀────│  Advertiser  │
@@ -91,7 +91,7 @@ ADMesh is a two-sided marketplace connecting screen owners with advertisers. The
 
 ### 3. Marketplace Engine (🔒 Proprietary)
 
-This is the core of ADMesh. It handles:
+This is the core of Ad-Mesh. It handles:
 
 - **Dynamic Pricing** — Real-time price computation based on demand, time, location, screen quality, and advertiser tier
 - **Matching** — Relevance scoring between advertiser requirements and available screens
@@ -255,7 +255,7 @@ Advertiser selects screen + dates
 
 <div align="center">
 
-*This document is part of the ADMesh showcase repository.*  
+*This document is part of the Ad-Mesh showcase repository.*  
 *For questions about architecture decisions, reach out to the maintainers.*
 
 </div>

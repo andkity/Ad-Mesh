@@ -5,7 +5,7 @@ module.exports = {
   db: {
     host: process.env.DB_HOST || "localhost",
     port: process.env.DB_PORT || 5432,
-    name: process.env.DB_NAME || "admesh_dev",
+    name: process.env.DB_NAME || "ad-mesh_dev",
   },
   // JWT config abstracted
   jwt: {

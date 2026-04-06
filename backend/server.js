@@ -17,7 +17,7 @@ app.get("/health", (req, res) => {
 
 const PORT = process.env.PORT || 4000;
 app.listen(PORT, () => {
-  console.log(`[ADMesh API] Running on port ${PORT}`);
+  console.log(`[Ad-Mesh API] Running on port ${PORT}`);
 });
 
 module.exports = app;

@@ -7,10 +7,10 @@ const { v4: uuidv4 } = require("uuid");
 const users = [
   {
     id: "usr_a1b2c3d4",
-    email: "owner@admesh.io",
+    email: "owner@ad-mesh.io",
     name: "Ankit S.",
     role: "screen_owner",
-    organization: "ADMesh Demo",
+    organization: "Ad-Mesh Demo",
     verified: true,
     created_at: "2024-01-15T10:00:00Z",
   },

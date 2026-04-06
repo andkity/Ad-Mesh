@@ -129,7 +129,7 @@ export default function DashboardPage() {
             <Monitor className="w-4 h-4 text-white" />
           </div>
           <span className="text-lg font-semibold tracking-tight">
-            ADMesh
+            Ad-Mesh
           </span>
         </div>
 

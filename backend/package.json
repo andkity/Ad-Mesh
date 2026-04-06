@@ -1,7 +1,7 @@
 {
-  "name": "admesh-api",
+  "name": "ad-mesh-api",
   "version": "1.0.0",
-  "description": "ADMesh DOOH Marketplace API (sanitized)",
+  "description": "Ad-Mesh DOOH Marketplace API (sanitized)",
   "main": "server.js",
   "scripts": {
     "dev": "nodemon server.js",
