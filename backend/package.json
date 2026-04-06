@@ -1,7 +1,7 @@
 {
-  "name": "screenvault-api",
+  "name": "admesh-api",
   "version": "1.0.0",
-  "description": "ScreenVault DOOH Marketplace API (sanitized)",
+  "description": "ADMesh DOOH Marketplace API (sanitized)",
   "main": "server.js",
   "scripts": {
     "dev": "nodemon server.js",

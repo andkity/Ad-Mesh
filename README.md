@@ -1,18 +1,18 @@
 <div align="center">
 
-# 🖥️ ScreenVault
+# 🖥️ ADMesh
 
 ### The DOOH Marketplace
 
 **Turn any screen into a revenue stream.**
 
-[![Live Demo](https://img.shields.io/badge/demo-live-brightgreen?style=flat-square)](https://screenvault-eight.vercel.app)
+[![Live Demo](https://img.shields.io/badge/demo-live-brightgreen?style=flat-square)](https://admesh-eight.vercel.app)
 [![Built with](https://img.shields.io/badge/built%20with-Next.js%20%2B%20Node-black?style=flat-square)](https://nextjs.org)
 [![Status](https://img.shields.io/badge/status-active%20development-blue?style=flat-square)]()
 
 <br />
 
-<img src="public/screenshots/hero-landing.png" alt="ScreenVault Landing" width="800" />
+<img src="public/screenshots/hero-landing.png" alt="ADMesh Landing" width="800" />
 
 </div>
 
@@ -28,7 +28,7 @@ Nobody connects the two.
 
 ## The Product
 
-**ScreenVault** is a two-sided marketplace for Digital Out-of-Home (DOOH) advertising:
+**ADMesh** is a two-sided marketplace for Digital Out-of-Home (DOOH) advertising:
 
 - **Screen Owners** list their idle TVs, signage, and displays → start earning
 - **Advertisers** discover, book, and run ads on relevant screens → reach real audiences

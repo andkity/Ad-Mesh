@@ -111,7 +111,7 @@ export default function LandingPage() {
               <Monitor className="w-4 h-4 text-white" />
             </div>
             <span className="text-lg font-semibold tracking-tight">
-              ScreenVault
+              ADMesh
             </span>
           </div>
           <div className="hidden md:flex items-center gap-8 text-sm text-text-secondary">
@@ -381,7 +381,7 @@ export default function LandingPage() {
         </div>
       </section>
 
-      {/* Why ScreenVault */}
+      {/* Why ADMesh */}
       <section className="py-24 sm:py-32">
         <div className="max-w-7xl mx-auto px-6">
           <motion.div
@@ -393,7 +393,7 @@ export default function LandingPage() {
             className="text-center mb-16"
           >
             <p className="text-accent text-sm font-medium tracking-widest uppercase mb-3">
-              Why ScreenVault
+              Why ADMesh
             </p>
             <h2 className="text-3xl sm:text-4xl font-bold tracking-tight">
               Built different
@@ -494,10 +494,10 @@ export default function LandingPage() {
             <div className="w-6 h-6 rounded bg-accent flex items-center justify-center">
               <Monitor className="w-3 h-3 text-white" />
             </div>
-            <span className="text-sm font-medium">ScreenVault</span>
+            <span className="text-sm font-medium">ADMesh</span>
           </div>
           <p className="text-xs text-text-muted">
-            © 2025 ScreenVault. Turning attention into revenue.
+            © 2025 ADMesh. Turning attention into revenue.
           </p>
         </div>
       </footer>

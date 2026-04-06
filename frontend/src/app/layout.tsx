@@ -2,12 +2,12 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "ScreenVault — The DOOH Marketplace",
+  title: "ADMesh — The DOOH Marketplace",
   description:
     "Turn any screen into a revenue-generating asset. The marketplace connecting screen owners with advertisers.",
   keywords: ["DOOH", "digital signage", "advertising", "marketplace", "screens"],
   openGraph: {
-    title: "ScreenVault — The DOOH Marketplace",
+    title: "ADMesh — The DOOH Marketplace",
     description: "Turn any screen into a revenue-generating asset.",
     type: "website",
   },

@@ -15,7 +15,7 @@ const authenticate = (req, res, next) => {
   req.user = {
     id: "usr_a1b2c3d4",
     role: "screen_owner",
-    email: "demo@screenvault.io",
+    email: "demo@admesh.io",
   };
   next();
 };
